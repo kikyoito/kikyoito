@@ -1,8 +1,8 @@
 <h1 align="center">Mahesh K.</h1>
 
 <p align="center">
-  Hey, I'm <code>Mahesh</code>, an engineering <code>freshman</code>. Learning to code and improve daily <br />
-  Currently diving into <b>data structures & algorithms</b> using C++, alongside basic <b>web dev</b> stack.
+  hey, I'm <code>mahesh</code>, an engineering <code>freshman</code>. Learning to code and improve daily <br />
+  currently diving into <b>data structures & algorithms</b> using C++, alongside basic <b>web dev</b> stack.
 </p>
 
 <br />
